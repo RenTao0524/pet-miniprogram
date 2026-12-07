@@ -1,0 +1,67 @@
+.pets {
+  .page-title {
+    display: block;
+    font-size: 40px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 12px;
+  }
+
+  .page-tip {
+    display: block;
+    font-size: 24px;
+    color: #999999;
+    margin-bottom: 24px;
+  }
+
+  .pet-card {
+    display: flex;
+    align-items: center;
+
+    .pet-avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: #fff3e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 24px;
+
+      .pet-emoji {
+        font-size: 48px;
+      }
+    }
+
+    .pet-info {
+      flex: 1;
+
+      .pet-name {
+        display: block;
+        font-size: 34px;
+        font-weight: 600;
+        color: #333333;
+        margin-bottom: 8px;
+      }
+
+      .pet-meta {
+        display: block;
+        font-size: 26px;
+        color: #666666;
+        margin-bottom: 12px;
+      }
+
+      .pet-tag {
+        display: inline-block;
+        padding: 4px 16px;
+        border-radius: 20px;
+        background: #ff9800;
+
+        .pet-tag-text {
+          font-size: 22px;
+          color: #ffffff;
+        }
+      }
+    }
+  }
+}
