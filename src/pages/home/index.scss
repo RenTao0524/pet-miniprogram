@@ -1,0 +1,40 @@
+.home {
+  padding-bottom: 48px;
+
+  .hero {
+    text-align: center;
+    padding: 48px 24px;
+
+    .hero-title {
+      display: block;
+      font-size: 44px;
+      font-weight: 700;
+      color: #ff9800;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      display: block;
+      font-size: 28px;
+      color: #999999;
+    }
+  }
+
+  .feature-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+
+    .feature-item {
+      margin-bottom: 24px;
+
+      .feature-title {
+        display: block;
+        font-size: 32px;
+        font-weight: 600;
+        color: #333333;
+        margin-bottom: 12px;
+      }
+    }
+  }
+}

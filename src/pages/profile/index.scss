@@ -1,0 +1,72 @@
+.profile {
+  .user-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    .avatar {
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+      background: #ff9800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+
+      .avatar-text {
+        font-size: 48px;
+        color: #ffffff;
+      }
+    }
+
+    .nickname {
+      display: block;
+      font-size: 40px;
+      font-weight: 600;
+      color: #333333;
+      margin-bottom: 12px;
+    }
+
+    .user-id {
+      display: block;
+      font-size: 26px;
+      color: #999999;
+    }
+  }
+
+  .menu {
+    padding: 0 24px;
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid #f0f0f0;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .menu-text {
+        font-size: 30px;
+        color: #333333;
+      }
+
+      .menu-arrow {
+        font-size: 32px;
+        color: #999999;
+      }
+    }
+  }
+
+  .placeholder-note {
+    display: block;
+    text-align: center;
+    font-size: 24px;
+    color: #999999;
+    margin-top: 48px;
+  }
+}
